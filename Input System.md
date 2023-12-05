@@ -2,10 +2,8 @@ This page covers at what part of the code the inputs are redirected to enable in
 
 > Note: This is for MC 1.12.2 which uses LWJGL 2. This is changed starting with 1.14.4 and LWJGL 3
 
-The goal that we set was creating a system that imitates the vanilla system and that it can also record the entire keyboard.
-
 ## Vanilla
-Consider this figure. It shows the way an input on your phyical keyboard takes up to the place where it is executed.
+Consider this diagram. It shows the way an input on your physical keyboard takes, up to the place where it is executed.
 
 [[Vanilla Input System.png]]
 
@@ -23,10 +21,10 @@ For player movement, we only care about the first 2 values, however the third wi
 
 This event will stay in the internal LWJGL buffer until Minecraft polls all events, which happens every tick.
 
-This buffer has a limit on how many inputs it can hold and how many you can retrieve at once. Additionally, there are 2 seperate buffers for Mouse and Keyboard, however both are polled at the start of each tick.
+This buffer has a limit on how many inputs it can hold and how many you can retrieve at once. Additionally, there are 2 separate buffers for Mouse and Keyboard, however both are polled at the start of each tick.
 
 ### Keybindings
-LWJGL only stores the keyboard events that happened inbetween ticks. The job of figuring out which keys are currently pressed is done using the keybindings.
+LWJGL only stores the keyboard events that happened in between ticks. The job of figuring out which keys are currently pressed is done using the keybindings.
 
 It is basically a copy of the physical keyboard and has functionality of assigning actions to certain keys.
 
@@ -38,7 +36,7 @@ The player controller checks the keybinds every tick, whether the "action" shoul
 ## Redirecting Targets
 Now we have a choice at which point we want to implement our input system. I will go over each and list advantages and disadvantages
 ### Physical Keyboard -> LWJGL
-The first obvious target would be to virtually press the phyical keyboard. This can be achieved for example with a Java Robot.
+The first obvious target would be to virtually press the physical keyboard. This can be achieved for example with a Java Robot.
 
 That has the serious disadvantage that this allows the TASer to target other programs beside Minecraft. This poses lots of security risks when running untrusted Minecraft TASes and is overall a bad idea.
 ### Keybindings -> PlayerController
