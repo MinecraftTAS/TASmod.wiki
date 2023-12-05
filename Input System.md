@@ -7,7 +7,7 @@ The goal that we set was creating a system that imitates the vanilla system and 
 ## Vanilla
 Consider this figure. It shows the way an input on your phyical keyboard takes up to the place where it is executed.
 
-![[Vanilla Input System.png]]
+[[Vanilla Input System.png]]
 
 For this, we assume that the input is the key <kbd>W</kbd> and that we use the default keybindings in Minecraft.
 
@@ -55,7 +55,7 @@ The only downside compared to Keybindings->PlayerController is that the keybindi
 ### Implementation
 To summarize, this is the figure for TASmod
 
-![[TASmod Input System.png]]
+[[TASmod Input System.png]]
 
 As you can see, the inputs from LWJGL are redirected to TASmods *VirtualInput* which internally splits itself up into *VirtualKeyboard* and *VirtualMouse* before going back to the Keybindings.
 
