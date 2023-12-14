@@ -1,6 +1,7 @@
 This page covers at what part of the code the inputs are redirected to enable input playback.
 
-> Note: This is for MC 1.12.2 which uses LWJGL 2. This is changed starting with 1.14.4 and LWJGL 3
+> [!Note]
+> This is for MC 1.12.2 which uses LWJGL 2. This is changed starting with 1.14.4 and LWJGL 3
 
 ## Vanilla
 Consider this diagram. It shows the way an input on your physical keyboard takes, up to the place where it is executed.
@@ -61,4 +62,5 @@ The ["virtual" package](https://github.com/MinecraftTAS/TASmod/tree/dc5886ee6783
 
 All of the actual Mixin classes which hook into the game code can be found in the package [mixin/playbackhooks](https://github.com/MinecraftTAS/TASmod/tree/dc5886ee6783094f254bc821a5114c87b0eee42f/src/main/java/com/minecrafttas/tasmod/mixin/playbackhooks)
 
-> Note: I just noticed that a part is missing and can be found in [MixinMinecraft](https://github.com/MinecraftTAS/TASmod/blob/dc5886ee6783094f254bc821a5114c87b0eee42f/src/main/java/com/minecrafttas/tasmod/mixin/MixinMinecraft.java)... I should really split this to avoid confusion.
+> [!Note]
+> I just noticed that a part is missing and can be found in [MixinMinecraft](https://github.com/MinecraftTAS/TASmod/blob/dc5886ee6783094f254bc821a5114c87b0eee42f/src/main/java/com/minecrafttas/tasmod/mixin/MixinMinecraft.java)... I should really split this to avoid confusion.
